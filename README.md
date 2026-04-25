@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Chet 👋
 
-<!--
-**chet-parin/chet-parin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year CS student from Thailand, building toward a career in AI.
 
-Here are some ideas to get you started:
+## What I'm learning
+- 🐍 Python & Machine Learning fundamentals
+- 🤖 Deep Learning & LLM internals
+- 🛡️ AI Safety concepts
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current focus
+Starting my ML journey from scratch — documenting everything along the way.
+
+## Tech I already know
+- Go · React · TypeScript
+- Network monitoring systems (Grafana-based)
+
+## Connect
+- 📍 Thailand
